@@ -1,0 +1,6 @@
+Welcome to the Btcinform wiki!
+Blockchain: Bitcoin is powered by open-source code known as [blockchain](https://www.nerdwallet.com/article/investing/blockchain), which creates a shared public history of transactions organized into "blocks" that are "chained" together to prevent tampering. This technology creates a permanent record of each transaction, and it provides a way for every Bitcoin user to operate with the same understanding of who owns what.
+
+Private and public keys: A Bitcoin wallet contains a public key and a private key, which work together to allow the owner to initiate and digitally sign transactions. This unlocks the central function of Bitcoin — securely transferring ownership from one user to another.
+
+Bitcoin mining: Users on the Bitcoin network verify transactions through a process known as mining, which is designed to confirm that new transactions are consistent with other transactions that have been completed in the past. This ensures that you can’t spend a Bitcoin you don’t have, or that you have previously spent.
